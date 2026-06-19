@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educación Financiera | Cultura Digital II</title>
+    <style>
+        :root {
+            --primary: #1e40af;
+            --accent: #3b82f6;
+            --light: #f8fafc;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        nav {
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            list-style: none;
+            padding: 1rem;
+            gap: 1.5rem;
+        }
+        nav a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--accent);
+        }
+        section {
+            padding: 4rem 8%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .hero {
+            background: var(--light);
+            text-align: center;
+        }
+        h2 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin: 1rem 0;
+        }
+        footer {
+            background: #1e2937;
+            color: white;
+            text-align: center;
+            padding: 2.5rem 1rem;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            margin-top: 1rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Educación Financiera</h1>
+        <p>Aprende a tomar el control de tu dinero y construir un futuro sólido</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#intro">Introducción</a></li>
+            <li><a href="#importancia">Importancia</a></li>
+            <li><a href="#conceptos">Conceptos Básicos</a></li>
+            <li><a href="#consejos">Consejos Prácticos</a></li>
+            <li><a href="#errores">Errores Comunes</a></li>
+            <li><a href="#conclusion">Conclusión</a></li>
+        </ul>
+    </nav>
+
+    <section id="intro" class="hero">
+        <h2>¿Qué es la Educación Financiera?</h2>
+        <p style="max-width: 800px; margin: 0 auto 2rem;">
+            La educación financiera es el proceso de adquirir conocimientos y habilidades para tomar decisiones informadas sobre el dinero: cómo ganarlo, gastarlo, ahorrarlo e invertirlo.
+        </p>
+        <img src="https://source.unsplash.com/random/1200x600/?finance" alt="Educación Financiera">
+    </section>
+
+    <section id="importancia">
+        <h2>¿Por qué es importante?</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Independencia</h3>
+                <p>Te permite tomar decisiones sin depender económicamente de otros.</p>
+            </div>
+            <div class="card">
+                <h3>Seguridad</h3>
+                <p>Te ayuda a enfrentar emergencias y planificar el futuro.</p>
+            </div>
+            <div class="card">
+                <h3>Libertad</h3>
+                <p>Mejora tu calidad de vida al reducir estrés financiero.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="conceptos" style="background: #f8fafc;">
+        <h2>Conceptos Básicos</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Presupuesto</h3>
+                <p>Registro de ingresos y gastos para controlar tu dinero.</p>
+            </div>
+            <div class="card">
+                <h3>Ahorro</h3>
+                <p>Reservar parte de tus ingresos para metas futuras.</p>
+            </div>
+            <div class="card">
+                <h3>Inversión</h3>
+                <p>Hacer que tu dinero trabaje para ti (acciones, fondos, etc.).</p>
+            </div>
+            <div class="card">
+                <h3>Deuda</h3>
+                <p>Dinero prestado que debe devolverse con intereses.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="consejos">
+        <h2>Consejos Prácticos</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>1. Registra tus gastos</h3>
+                <p>Usa apps o una libreta durante un mes.</p>
+            </div>
+            <div class="card">
+                <h3>2. La regla 50/30/20</h3>
+                <p>50% necesidades, 30% deseos, 20% ahorro/deuda.</p>
+            </div>
+            <div class="card">
+                <h3>3. Crea un fondo de emergencia</h3>
+                <p>Equivalente a 3-6 meses de gastos.</p>
+            </div>
+            <div class="card">
+                <h3>4. Evita compras impulsivas</h3>
+                <p>Espera 24-48 horas antes de comprar algo no esencial.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="errores" style="background: #f8fafc;">
+        <h2>Errores Comunes a Evitar</h2>
+        <ul style="max-width: 800px; margin: 0 auto; font-size: 1.1rem;">
+            <li>● Gastar más de lo que ganas</li>
+            <li>● No tener metas financieras claras</li>
+            <li>● Caer en deudas de tarjetas de crédito</li>
+            <li>● No informarse antes de invertir</li>
+            <li>● Ignorar el poder del interés compuesto</li>
+        </ul>
+    </section>
+
+    <section id="conclusion">
+        <div class="card" style="text-align: center;">
+            <h2>Conclusión</h2>
+            <p>La educación financiera no es solo para ricos, es una herramienta poderosa para todos. Empezar hoy, aunque sea con pequeños cambios, puede transformar tu futuro.</p>
+            <a href="#" class="btn">¡Comienza tu camino financiero hoy!</a>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>Educación Financiera</strong> - Trabajo de Cultura Digital II</p>
+        <p>Estudiante: [Tu Nombre Aquí]</p>
+        <p>Colegio Nacional de Educación Profesional Técnica | APIC-00 | Junio 2026</p>
+    </footer>
+
+</body>
+</html>
